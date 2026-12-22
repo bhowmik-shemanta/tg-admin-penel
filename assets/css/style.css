@@ -1,0 +1,264 @@
+.tg-admin-wrap {
+    max-width: 780px;
+    margin: 25px auto 0 10px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1e293b;
+}
+.tg-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.tg-header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+    color: #0f172a;
+}
+.tg-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+.tg-toast {
+    background: #10b981;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 13px;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Card & Sections */
+.tg-form-card {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+.tg-form-body {
+    padding: 28px;
+}
+.tg-section-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #64748b;
+    margin: 28px 0 18px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #f1f5f9;
+}
+.tg-section-title:first-child {
+    margin-top: 0;
+}
+
+.tg-field-group {
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #f1f5f9;
+}
+.tg-field-group:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+.tg-flex-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tg-label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 2px;
+}
+.tg-desc {
+    display: block;
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+/* Inputs & Textarea */
+.tg-input-icon-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.tg-input,
+.tg-textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    transition:
+        border-color 0.2s,
+        box-shadow 0.2s;
+}
+.tg-input:focus,
+.tg-textarea:focus {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 3px rgba(34, 113, 177, 0.15);
+    outline: none;
+}
+.tg-textarea {
+    font-family: monospace;
+}
+.tg-icon-btn {
+    position: absolute;
+    right: 10px;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    color: #334155;
+}
+.tg-icon-btn:hover {
+    background: #e2e8f0;
+}
+
+/* Toggle Switch */
+.tg-switch {
+    position: relative;
+    display: inline-block;
+    width: 48px;
+    height: 26px;
+    flex-shrink: 0;
+}
+.tg-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+.tg-slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background-color: #cbd5e1;
+    transition: 0.3s;
+    border-radius: 26px;
+}
+.tg-slider:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.3s;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+input:checked + .tg-slider {
+    background-color: #2271b1;
+}
+input:checked + .tg-slider:before {
+    transform: translateX(22px);
+}
+
+/* Range Slider */
+.tg-range {
+    width: 100%;
+    accent-color: #2271b1;
+    cursor: pointer;
+}
+.tg-badge {
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Radio Cards */
+.tg-radio-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 8px;
+}
+.tg-radio-card input {
+    display: none;
+}
+.tg-card-box {
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.tg-card-box:hover {
+    border-color: #cbd5e1;
+}
+.tg-card-box strong {
+    display: block;
+    font-size: 14px;
+    color: #0f172a;
+}
+.tg-card-box span {
+    font-size: 12px;
+    color: #64748b;
+}
+.tg-radio-card input:checked + .tg-card-box {
+    border-color: #2271b1;
+    background: #f8fafc;
+}
+
+/* Sticky Footer */
+.tg-footer {
+    position: sticky;
+    bottom: 0;
+    background: #f8fafc;
+    padding: 16px 28px;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+.tg-unsaved-indicator {
+    font-size: 13px;
+    color: #d97706;
+    font-weight: 500;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+.tg-unsaved-indicator.visible {
+    opacity: 1;
+}
+.tg-btn-primary {
+    background: #2271b1;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.tg-btn-primary:hover {
+    background: #135e96;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

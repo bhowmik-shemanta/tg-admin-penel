@@ -17,7 +17,7 @@
     </div>
 
     <!-- Single Unified Form Card -->
-    <form method="post" action="" class="tg-form-card">
+    <form method="post" action="<?php echo admin_url( 'admin-post.php' ); ?>" class="tg-form-card">
         <?php wp_nonce_field( 'tg_user_profile_action', 'tg_user_profile_nonce' ); ?>
 
         <div class="tg-form-body">
@@ -97,7 +97,8 @@
         </div>
 
         <!-- pass nonce -->
-        <input type="hidden" name="tg_user_profile_nonce" value="<?php echo esc_attr( wp_create_nonce( 'tg_user_profile_nonce' ) ); ?>">
+        <input type="hidden" name="action" value="tg_user_profile_update">
+        <input type="hidden" name="nonce" value="<?php echo esc_attr( wp_create_nonce( 'tg_user_profile_nonce' ) ); ?>">
 
         <!-- Sticky Footer Action Bar -->
         <div class="tg-footer">

@@ -70,7 +70,7 @@ function tg_admin_panel_page() {
 function tg_admin_panel_handle_form_submission() {
     
     // nonce verification for security
-    if ( ! wp_verify_nonce( $_REQUEST['tg_user_profile_nonce'], 'tg_user_profile_action' ) ) {
+    if ( ! wp_verify_nonce( $_REQUEST['nonce'], 'tg_user_profile_nonce' ) ) {
         wp_die( __( 'Nonce verification failed. Please try again.', 'tg-admin-panel' ) );
     }
     
